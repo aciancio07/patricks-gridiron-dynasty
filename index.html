@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#080c13">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Gridiron Dynasty">
+
+    <title>Patrick's Gridiron Dynasty — Christmas Edition</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="teams.js" defer></script>
+    <script src="progression.js" defer></script>
+    <script src="career.js" defer></script>
+    <script src="career-game.js" defer></script>
+    <script src="league.js" defer></script>
+    <script src="recruitment.js" defer></script>
+    <script src="legacy.js" defer></script>
+    <script src="locker.js" defer></script>
+    <script src="achievements.js" defer></script>
+    <script src="powerups.js" defer></script>
+    <script src="offense.js" defer></script>
+    <script src="defense.js" defer></script>
+    <script src="audio.js" defer></script>
+    <script src="game.js" defer></script>
+    <script src="celebrations.js" defer></script>
+    <script src="app.js" defer></script>
+
+</head>
+
+<body>
+    <main id="app">
+        <section id="menu" class="menu" aria-label="Main menu">
+            <img class="menu-art" src="assets/menu/main-menu.webp"
+                alt="Patrick's Gridiron Dynasty — Christmas Edition, player number 20">
+            <button class="hotspot" data-screen="career" style="--x:27.5%;--y:59.7%;--w:44.2%;--h:7.9%">Continue
+                Career</button>
+            <button class="hotspot" data-screen="quick" style="--x:22.4%;--y:68.2%;--w:26.8%;--h:6.3%">Quick
+                Play</button>
+            <button class="hotspot" data-screen="training" style="--x:50.1%;--y:68.2%;--w:27.4%;--h:6.3%">Training
+                Camp</button>
+            <button class="hotspot" data-screen="locker" style="--x:22.2%;--y:74.8%;--w:27%;--h:6.4%">Locker
+                Room</button>
+            <button class="hotspot" data-screen="stats" style="--x:50.1%;--y:74.8%;--w:27.5%;--h:6.4%">Player
+                Stats</button>
+            <button class="hotspot" data-screen="trophies" style="--x:22%;--y:81.5%;--w:27.2%;--h:6.4%">Trophy
+                Room</button>
+            <button class="hotspot" data-screen="stadiums"
+                style="--x:50.1%;--y:81.5%;--w:27.4%;--h:6.4%">Stadiums</button>
+            <button class="hotspot" data-screen="settings"
+                style="--x:33.7%;--y:88.1%;--w:28.6%;--h:6.4%">Settings</button>
+        </section>
+        <section id="panel" class="panel" hidden>
+            <header><button id="back" class="secondary">← Main menu</button><span class="tag">PLAYER #20</span></header>
+            <div id="content" tabindex="-1"></div>
+        </section>
+    </main>
+
+    <div id="rotate-screen" hidden>
+
+        <div class="rotate-card">
+
+            <div class="rotate-symbol">📱</div>
+
+            <small>PATRICK'S GRIDIRON DYNASTY</small>
+
+            <h1>Rotate Your Phone</h1>
+
+            <p>
+                Turn your phone sideways to enter the stadium.
+            </p>
+
+            <strong>PLAYER #20</strong>
+
+            <div class="rotate-version">
+                CHRISTMAS EDITION · BETA 0.9.0
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
